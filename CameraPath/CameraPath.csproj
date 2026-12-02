@@ -20,7 +20,7 @@
   <!--YMM4の内部描画を覗くためにHarmonyを使う-->
 
   <ItemGroup>
-    <PackageReference Include="Lib.Harmony" Version="2.4.2" />
+    <PackageReference Include="Lib.Harmony" Version="3.0.0-rc.8" />
   </ItemGroup>
 
   <ItemGroup>
